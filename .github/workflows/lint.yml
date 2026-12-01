@@ -51,7 +51,7 @@ jobs:
 
   # This job just check code style for in-template contributions.
   code-style:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
 
     steps:
       - uses: actions/checkout@b4ffde65f46336ab88eb53be808477a3936bae11 # v4
